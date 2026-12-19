@@ -6,7 +6,8 @@ int main()
 {
     string s; 
     getline(cin, s); 
-    for (char& ch : s) {
+    for (char& ch : s) 
+    {
         ch = tolower(static_cast<unsigned char>(ch));
     }
     bool vowel = false; 
